@@ -8,7 +8,7 @@
 	"properties": {
 		"minimum_critical_power": {
 			"type": "number",
-			"minimum": 0,
+			"default": 0,
 			"description": "How long you must charge a projectile for it to critically hit"
 		},
 		"projectile_entity": {

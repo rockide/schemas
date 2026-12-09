@@ -16,7 +16,9 @@
 			"$ref": "../general.json#/$defs/number_or_range",
 			"description": "Goal cooldown range in seconds. If specified, the cooldown will have to elapse even before the goal can be selected for the first time."
 		},
-		"duration_range": { "description": "Goal duration range in seconds." },
+		"duration_range": {
+			"description": "Goal duration range in seconds."
+		},
 		"on_end": {
 			"$ref": "../general.json#/$defs/trigger",
 			"description": "Event(s) to run when the goal ends."
@@ -31,6 +33,11 @@
 			"maximum": 2147483647,
 			"default": 0,
 			"description": ""
+		},
+		"trigger_on_end_when_interrupted": {
+			"type": "boolean",
+			"default": true,
+			"description": "Whether the 'on_end' events run when another goal interrupts this goal before its duration elapses."
 		}
 	},
 	"additionalProperties": false,

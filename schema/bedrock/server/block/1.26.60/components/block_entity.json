@@ -16,7 +16,8 @@
 		"entity_storage": {
 			"type": "boolean",
 			"default": false,
-			"description": "Stores serialized entities in this block via scripting."
+			"description": "Stores serialized entities in this block via scripting.",
+			"$comment": "beta or Upcoming Creator Features experiment"
 		}
 	}
 }

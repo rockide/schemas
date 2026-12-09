@@ -117,6 +117,14 @@ const BP_ENTRIES: JsonValidationEntry[] = [
 		url: "./schema/bedrock/server/worldgen/jigsaw_structure/_index.json",
 	},
 	{
+		fileMatch: "poi/blocks/**/*.{json,jsonc,json5}",
+		url: "./schema/bedrock/server/poi/block/_index.json",
+	},
+	{
+		fileMatch: "poi/tags/**/*.{json,jsonc,json5}",
+		url: "./schema/bedrock/server/poi/tag/_index.json",
+	},
+	{
 		fileMatch: "worldgen/metadata/**/*.{json,jsonc,json5}",
 		url: "./schema/bedrock/server/worldgen/structure_metadata/_index.json",
 	},
@@ -170,6 +178,10 @@ const RP_ENTRIES: JsonValidationEntry[] = [
 	{
 		fileMatch: "atmospherics/**/*.{json,jsonc,json5}",
 		url: "./schema/bedrock/client/atmospheric/_index.json",
+	},
+	{
+		fileMatch: "atomic_client_entities/**/*.{json,jsonc,json5}",
+		url: "./schema/bedrock/client/atomic_client_entity/_index.json",
 	},
 	{
 		fileMatch: "attachables/**/*.{json,jsonc,json5}",
