@@ -81,6 +81,14 @@ const BP_ENTRIES: JsonValidationEntry[] = [
 		url: "./schema/bedrock/server/camera/_index.json",
 	},
 	{
+		fileMatch: "cameras/lists/**/*.json",
+		url: "./schema/bedrock/server/camera_list/_index.json",
+	},
+	{
+		fileMatch: "cameras/splines/**/*.json",
+		url: "./schema/bedrock/server/camera_spline/_index.json",
+	},
+	{
 		fileMatch: "feature_rules/**/*.{json,jsonc,json5}",
 		url: "./schema/bedrock/server/feature_rule/_index.json",
 	},
@@ -115,6 +123,14 @@ const BP_ENTRIES: JsonValidationEntry[] = [
 	{
 		fileMatch: "poi/tags/**/*.{json,jsonc,json5}",
 		url: "./schema/bedrock/server/poi/tag/_index.json",
+	},
+	{
+		fileMatch: "worldgen/metadata/**/*.{json,jsonc,json5}",
+		url: "./schema/bedrock/server/worldgen/structure_metadata/_index.json",
+	},
+	{
+		fileMatch: "shifts.{json,jsonc,json5}",
+		url: "./schema/bedrock/server/shifts/_index.json",
 	},
 	{
 		fileMatch: "entities/**/*.{json,jsonc,json5}",
