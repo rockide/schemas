@@ -91,7 +91,10 @@
 			"description": "How to handle waterloggable blocks overlapping with existing liquid."
 		},
 		"on_placed": {
-			"$comment": "Optional callback run after the structure is placed (26.60 changelog). The creator-exposed interface is still in development and its shape is undocumented, so the value is unconstrained.",
+			"type": "string",
+			"description": "Name of callback used after this structure is placed in the world",
+			"$comment": "Native std::string, a name in the world's structure-placed callback table; not an event and has no entity subject. An empty string means no callback. An unknown name is registered silently with a no-op callable, and in 1.26.70 nothing binds a real callable to a name, so the field has no effect (26.60 changelog: the creator-exposed interface is still in development).",
+			"default": "",
 			"deprecated": true,
 			"doNotSuggest": true,
 			"deprecationMessage": "Internal only"
