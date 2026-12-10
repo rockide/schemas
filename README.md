@@ -2,7 +2,7 @@
 
 Provides JSON Schemas for Minecraft Bedrock Edition add-on development, with `format_version` versioning.
 
-Minecraft version: v1.26.60
+Minecraft version: v1.26.70
 
 ## compile
 
