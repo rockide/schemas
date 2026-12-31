@@ -1,0 +1,14 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/texture_list",
+	"templates": [
+		{
+			"label": "New Texture List",
+			"path": "",
+			"pathType": "value",
+			"body": [
+				"textures/$1"
+			]
+		}
+	]
+}

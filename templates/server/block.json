@@ -1,0 +1,33 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/block",
+	"templates": [
+		{
+			"label": "New Block",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:block": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}",
+						"menu_category": {
+							"category": "$3"
+						}
+					},
+					"components": {
+						"minecraft:geometry": {
+							"identifier": "${4}"
+						},
+						"minecraft:material_instances": {
+							"*": {
+								"texture": "${1:{{.namespace}}}:${2:{{.filename}}}"
+							}
+						},
+						"$0": null
+					}
+				}
+			}
+		}
+	]
+}

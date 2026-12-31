@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/feature_rule",
+	"templates": [
+		{
+			"label": "New Feature Rule",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:feature_rules": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filepath}}}",
+						"places_feature": "${3}"
+					},
+					"conditions": {
+						"placement_pass": "${4}",
+						"minecraft:biome_filter": {
+							"$0": null
+						}
+					},
+					"distribution": {
+						"iterations": "${5}",
+						"x": "${6}",
+						"y": "${7}",
+						"z": "${8}"
+					}
+				}
+			}
+		}
+	]
+}

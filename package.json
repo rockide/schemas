@@ -23,6 +23,7 @@
 		"fmt": "prettier --write .",
 		"create-schema": "bun scripts/schema.ts",
 		"generate": "bun scripts/generator/index.ts",
+		"generate-template": "bun scripts/generate_template.ts",
 		"prepack": "bun run generate && bun run compile",
 		"compile": "bun run validate && bun scripts/compile.ts",
 		"validate": "bun scripts/validator.ts"

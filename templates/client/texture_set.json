@@ -1,0 +1,30 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/texture_set",
+	"templates": [
+		{
+			"label": "New Texture Set (MER)",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:texture_set": {
+					"color": "${1:{{.filename}}}",
+					"metalness_emissive_roughness": "${2:{{.filename}}_mer}"
+				}
+			}
+		},
+		{
+			"label": "New Texture Set (MERS)",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:texture_set": {
+					"color": "${1:{{.filename}}}",
+					"metalness_emissive_roughness_subsurface": "${2:{{.filename}}_mers}"
+				}
+			}
+		}
+	]
+}

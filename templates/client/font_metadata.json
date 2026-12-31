@@ -1,0 +1,14 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/font_metadata",
+	"templates": [
+		{
+			"label": "New Font Metadata",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"$0": null
+			}
+		}
+	]
+}

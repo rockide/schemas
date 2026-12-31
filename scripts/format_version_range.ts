@@ -97,7 +97,7 @@ export class FormatVersionRange {
 	}
 }
 
-type Parts = number[];
+export type Parts = number[];
 
 /**
  * Compares two arrays of numbers lexicographically (like semver).
@@ -106,7 +106,7 @@ type Parts = number[];
  * @param b
  * @returns
  */
-function compareParts(a: Parts, b: Parts): -1 | 0 | 1 {
+export function compareParts(a: Parts, b: Parts): -1 | 0 | 1 {
 	for (let i = 0; i < a.length; i++) {
 		if (a[i] !== b[i]) {
 			return a[i] < b[i] ? -1 : 1;

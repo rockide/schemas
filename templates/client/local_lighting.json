@@ -1,0 +1,28 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/local_lighting",
+	"templates": [
+		{
+			"label": "New Local Light Settings",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:local_light_settings": {
+					"$0": null
+				}
+			}
+		},
+		{
+			"label": "New Block Light",
+			"path": "minecraft:local_light_settings/*",
+			"pathType": "key",
+			"body": {
+				"${1:{{.namespace}}}:$2": {
+					"light_color": "#${3:FFFFFF}",
+					"$0": null
+				}
+			}
+		}
+	]
+}

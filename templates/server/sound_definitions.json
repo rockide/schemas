@@ -1,0 +1,29 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/sound_definitions",
+	"templates": [
+		{
+			"label": "New Server Sound Definitions",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:server_sound_definitions": [
+					{
+						"sound_event_name": "${1:{{.namespace}}}:$2",
+						"$0": null
+					}
+				]
+			}
+		},
+		{
+			"label": "New Sound",
+			"path": "minecraft:server_sound_definitions/*",
+			"pathType": "value",
+			"body": {
+				"sound_event_name": "${1:{{.namespace}}}:$2",
+				"$0": null
+			}
+		}
+	]
+}

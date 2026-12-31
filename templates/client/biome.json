@@ -1,0 +1,22 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/biome",
+	"templates": [
+		{
+			"label": "New Client Biome",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:client_biome": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"components": {
+						"$0": null
+					}
+				}
+			}
+		}
+	]
+}

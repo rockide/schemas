@@ -1,0 +1,16 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/functions",
+	"templates": [
+		{
+			"label": "New Tick Functions",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"values": [
+					"${1:{{.namespace}}}/${2:tick}"
+				]
+			}
+		}
+	]
+}

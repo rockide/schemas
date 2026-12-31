@@ -1,0 +1,112 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"type": "object",
+	"required": ["kind", "templates"],
+	"properties": {
+		"kind": {
+			"$ref": "#/$defs/kind"
+		},
+		"templates": {
+			"type": "array",
+			"items": {
+				"type": "object",
+				"required": ["label", "path", "pathType"],
+				"properties": {
+					"label": {
+						"type": "string"
+					},
+					"kind": {
+						"$ref": "#/$defs/kind"
+					},
+					"path": {
+						"type": "string"
+					},
+					"pathType": {
+						"type": "string",
+						"enum": ["key", "value"]
+					},
+					"body": {
+						"type": ["object", "array"]
+					}
+				}
+			}
+		}
+	},
+	"$defs": {
+		"kind": {
+			"type": "string",
+			"enum": [
+				"client/animation",
+				"client/animation_controller",
+				"client/atmospheric",
+				"client/atomic_client_entity",
+				"client/attachable",
+				"client/biome",
+				"client/biomes_client",
+				"client/blocks",
+				"client/block_culling",
+				"client/color_grading",
+				"client/cubemap",
+				"client/entity",
+				"client/flipbook_textures",
+				"client/fog",
+				"client/font_metadata",
+				"client/geometry",
+				"client/item",
+				"client/item_texture",
+				"client/languages",
+				"client/lighting",
+				"client/local_lighting",
+				"client/material",
+				"client/music_definitions",
+				"client/particle",
+				"client/pbr",
+				"client/point_lights",
+				"client/render_controller",
+				"client/shadows",
+				"client/skins",
+				"client/sounds",
+				"client/sound_definitions",
+				"client/splashes",
+				"client/terrain_texture",
+				"client/texture_list",
+				"client/texture_set",
+				"client/ui",
+				"client/water",
+				"server/aim_assist",
+				"server/aim_assist_categories",
+				"server/animation",
+				"server/animation_controller",
+				"server/biome",
+				"server/block",
+				"server/camera",
+				"server/camera_list",
+				"server/camera_spline",
+				"server/crafting_item_catalog",
+				"server/dialogue",
+				"server/dimension",
+				"server/entity",
+				"server/features",
+				"server/feature_rule",
+				"server/functions",
+				"server/item",
+				"server/loot_table",
+				"server/poi",
+				"server/poi/block",
+				"server/poi/tag",
+				"server/recipe",
+				"server/shifts",
+				"server/sound_definitions",
+				"server/spawn_rule",
+				"server/trading",
+				"server/voxel",
+				"server/worldgen",
+				"server/worldgen/jigsaw_structure",
+				"server/worldgen/processor_list",
+				"server/worldgen/structure_metadata",
+				"server/worldgen/structure_set",
+				"server/worldgen/template_pool"
+			]
+		}
+	}
+}

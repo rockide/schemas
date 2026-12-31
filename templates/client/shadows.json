@@ -1,0 +1,17 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/shadows",
+	"templates": [
+		{
+			"label": "New Shadow Settings",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:shadow_settings": {
+					"$0": null
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,20 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/color_grading",
+	"templates": [
+		{
+			"label": "New Color Grading Settings",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:color_grading_settings": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"$0": null
+				}
+			}
+		}
+	]
+}

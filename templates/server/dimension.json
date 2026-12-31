@@ -1,0 +1,25 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/dimension",
+	"templates": [
+		{
+			"label": "New Dimension",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:dimension": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"components": {
+						"minecraft:generation": {
+							"generator_type": "void"
+						},
+						"$0": null
+					}
+				}
+			}
+		}
+	]
+}

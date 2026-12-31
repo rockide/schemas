@@ -1,0 +1,26 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/biomes_client",
+	"templates": [
+		{
+			"label": "New Biomes Client",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"biomes": {
+					"$0": null
+				}
+			}
+		},
+		{
+			"label": "New Biome",
+			"path": "biomes/*",
+			"pathType": "key",
+			"body": {
+				"${1:{{.namespace}}}:$2": {
+					"$0": null
+				}
+			}
+		}
+	]
+}

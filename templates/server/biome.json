@@ -1,0 +1,22 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/biome",
+	"templates": [
+		{
+			"label": "New Biome",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:biome": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"components": {
+						"$0": null
+					}
+				}
+			}
+		}
+	]
+}

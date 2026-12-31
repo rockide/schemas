@@ -1,0 +1,28 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/item_texture",
+	"templates": [
+		{
+			"label": "New Item Texture",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"resource_pack_name": "pack.name",
+				"texture_name": "atlas.items",
+				"texture_data": {
+					"$0": null
+				}
+			}
+		},
+		{
+			"label": "New Texture",
+			"path": "texture_data/*",
+			"pathType": "key",
+			"body": {
+				"${1:{{.namespace}}}:$2": {
+					"textures": "textures/${2:{{.namespace_dir}}}/items/$2"
+				}
+			}
+		}
+	]
+}

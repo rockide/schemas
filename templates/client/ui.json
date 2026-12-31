@@ -1,0 +1,26 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/ui",
+	"templates": [
+		{
+			"label": "New UI",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"namespace": "${1:{{.filename}}}",
+				"$0": null
+			}
+		},
+		{
+			"label": "New Element",
+			"path": "*",
+			"pathType": "key",
+			"body": {
+				"$1": {
+					"type": "$2",
+					"$0": null
+				}
+			}
+		}
+	]
+}

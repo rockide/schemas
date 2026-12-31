@@ -1,0 +1,185 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/recipe",
+	"templates": [
+		{
+			"label": "New Shaped Recipe",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:recipe_shaped": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"tags": [
+						"${3}"
+					],
+					"pattern": [
+						"${4:#}"
+					],
+					"key": {
+						"${5:#}": {
+							"item": "${6}"
+						}
+					},
+					"unlock": [
+						{
+							"item": "${6}"
+						}
+					],
+					"result": {
+						"item": "${8}"
+					}
+				}
+			}
+		},
+		{
+			"label": "New Shapeless Recipe",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:recipe_shapeless": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"tags": [
+						"${3:crafting_table}"
+					],
+					"ingredients": [
+						{
+							"item": "${4}"
+						}
+					],
+					"unlock": [
+						{
+							"item": "${5}"
+						}
+					],
+					"result": {
+						"item": "${6}"
+					}
+				}
+			}
+		},
+		{
+			"label": "New Furnace Recipe",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:recipe_furnace": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"tags": [
+						"${3}"
+					],
+					"input": "${4}",
+					"output": "${5}"
+				}
+			}
+		},
+		{
+			"label": "New Brewing Mix Recipe",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:recipe_brewing_mix": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"tags": [
+						"brewing_stand"
+					],
+					"input": "${3}",
+					"reagent": "${4}",
+					"output": "${5}"
+				}
+			}
+		},
+		{
+			"label": "New Brewing Container Recipe",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:recipe_brewing_container": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"tags": [
+						"brewing_stand"
+					],
+					"input": "${3}",
+					"reagent": "${4}",
+					"output": "${5}"
+				}
+			}
+		},
+		{
+			"label": "New Material Reduction Recipe",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:recipe_material_reduction": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"tags": [
+						"material_reducer"
+					],
+					"input": "${3}",
+					"output": [
+						{
+							"item": "${4}",
+							"count": 1
+						}
+					]
+				}
+			}
+		},
+		{
+			"label": "New Smithing Transform Recipe",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:recipe_smithing_transform": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"tags": [
+						"smithing_table"
+					],
+					"template": "${3}",
+					"base": "${4}",
+					"addition": "${5}",
+					"result": "${6}"
+				}
+			}
+		},
+		{
+			"label": "New Smithing Trim Recipe",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:recipe_smithing_trim": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"tags": [
+						"smithing_table"
+					],
+					"template": "${3}",
+					"base": "${4}",
+					"addition": "${5}"
+				}
+			}
+		}
+	]
+}

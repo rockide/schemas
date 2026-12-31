@@ -1,0 +1,24 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/aim_assist_categories",
+	"templates": [
+		{
+			"label": "New Aim Assist Categories",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:aim_assist_categories": {
+					"categories": [
+						{
+							"name": "${1:{{.namespace}}}:${2:{{.filename}}}",
+							"priorities": {
+								"$0": null
+							}
+						}
+					]
+				}
+			}
+		}
+	]
+}

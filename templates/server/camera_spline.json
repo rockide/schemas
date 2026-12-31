@@ -1,0 +1,21 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/camera_spline",
+	"templates": [
+		{
+			"label": "New Camera Splines",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:camera_custom_splines": {
+					"splines": [
+						{
+							"$0": null
+						}
+					]
+				}
+			}
+		}
+	]
+}

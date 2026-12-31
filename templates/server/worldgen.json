@@ -1,0 +1,121 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/worldgen",
+	"templates": [
+		{
+			"kind": "server/worldgen/jigsaw_structure",
+			"label": "New Jigsaw Structure",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:jigsaw": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"step": "${3}",
+					"terrain_adaptation": "${4}",
+					"start_pool": "${1:{{.namespace}}}:$5",
+					"max_depth": "${6}",
+					"start_height": {
+						"type": "${7}",
+						"value": {
+							"absolute": "${8}"
+						}
+					},
+					"heightmap_projection": "${9}",
+					"$0": null
+				}
+			}
+		},
+		{
+			"kind": "server/worldgen/processor_list",
+			"label": "New Processor List",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:processor_list": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"processors": [
+						{
+							"processor_type": "${3}",
+							"rules": [
+								{
+									"output_state": "$4",
+									"$0": null
+								}
+							]
+						}
+					]
+				}
+			}
+		},
+		{
+			"kind": "server/worldgen/structure_metadata",
+			"label": "New Structure Metadata",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:jigsaw_structure_metadata": {
+					"metadata": {
+						"$0": null
+					}
+				}
+			}
+		},
+		{
+			"kind": "server/worldgen/structure_set",
+			"label": "New Structure Set",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:structure_set": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"placement": {
+						"type": "minecraft:random_spread",
+						"salt": "${3}",
+						"spacing": "${4}",
+						"separation": "${5}"
+					},
+					"structures": [
+						{
+							"structure": "${3:{{.namespace}}}:$4",
+							"weight": 1
+						}
+					]
+				}
+			}
+		},
+		{
+			"kind": "server/worldgen/template_pool",
+			"label": "New Template Pool",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:template_pool": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"elements": [
+						{
+							"element": {
+								"element_type": "${3}",
+								"location": "${1:{{.namespace}}}:$4"
+							},
+							"weight": 1
+						}
+					],
+					"fallback": "${4}"
+				}
+			}
+		}
+	]
+}

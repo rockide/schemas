@@ -1,0 +1,54 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/trading",
+	"templates": [
+		{
+			"label": "New Trade Table",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"tiers": [
+					{
+						"total_exp_required": 0,
+						"groups": [
+							{
+								"trades": [
+									{
+										"wants": [
+											{
+												"item": "${1}"
+											}
+										],
+										"gives": [
+											{
+												"item": "${2}"
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"label": "New Trade",
+			"path": "tiers/**/trades/*",
+			"pathType": "value",
+			"body": {
+				"wants": [
+					{
+						"item": "${1}"
+					}
+				],
+				"gives": [
+					{
+						"item": "${2}"
+					}
+				]
+			}
+		}
+	]
+}

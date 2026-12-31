@@ -1,0 +1,38 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/block_culling",
+	"templates": [
+		{
+			"label": "New Block Culling Rules",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:block_culling_rules": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"rules": [
+						{
+							"$0": null
+						}
+					]
+				}
+			}
+		},
+		{
+			"label": "New Rule",
+			"path": "minecraft:block_culling_rules/rules/*",
+			"pathType": "value",
+			"body": {
+				"direction": "${1}",
+				"geometry_part": {
+					"bone": "${2}",
+					"cube": 0,
+					"face": "${3}"
+				},
+				"$0": null
+			}
+		}
+	]
+}

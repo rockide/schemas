@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/atomic_client_entity",
+	"templates": [
+		{
+			"label": "New Atomic Client Entity",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "beta",
+				"minecraft:atomic_client_entity": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}",
+						"materials": {
+							"default": "${3}"
+						},
+						"textures": {
+							"default": "textures/${4:{{.namespace_dir}}}/${2:{{.filename}}}"
+						},
+						"geometry": {
+							"default": "geometry.${1:{{.namespace}}}.${2:{{.filename}}}"
+						},
+						"render_controllers": [
+							"${8}"
+						]
+					},
+					"components": {
+						"$0": null
+					}
+				}
+			}
+		}
+	]
+}

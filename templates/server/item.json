@@ -1,0 +1,23 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/item",
+	"templates": [
+		{
+			"label": "New Item",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:item": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"components": {
+						"minecraft:icon": "${3:{{.namespace}}}:${4:{{.filename}}}",
+						"$0": null
+					}
+				}
+			}
+		}
+	]
+}

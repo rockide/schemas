@@ -1,0 +1,27 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/blocks",
+	"templates": [
+		{
+			"label": "New Blocks",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"${1:{{.namespace}}}:$2": {
+					"sound": "${3}"
+				}
+			}
+		},
+		{
+			"label": "New Block",
+			"path": "*",
+			"pathType": "key",
+			"body": {
+				"${1:{{.namespace}}}:$2": {
+					"sound": "${3}"
+				}
+			}
+		}
+	]
+}
