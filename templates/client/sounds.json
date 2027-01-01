@@ -1,0 +1,49 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/sounds",
+	"templates": [
+		{
+			"label": "New Sounds",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"entity_sounds": {
+					"entities": {
+						"$0": null
+					}
+				}
+			}
+		},
+		{
+			"label": "New Entity Sound",
+			"path": "entity_sounds/entities/*",
+			"pathType": "key",
+			"body": {
+				"${1:{{.namespace}}}:$2": {
+					"volume": 1,
+					"pitch": 1,
+					"events": {
+						"$0": null
+					}
+				}
+			}
+		},
+		{
+			"label": "New Dummy Entity Sound",
+			"path": "entity_sounds/entities/*",
+			"pathType": "key",
+			"body": {
+				"${1:{{.namespace}}}:$2": {
+					"volume": 0,
+					"pitch": 0,
+					"events": {
+						"hurt": "",
+						"death": "",
+						"fall.big": "",
+						"fall.small": ""
+					}
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,20 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/cubemap",
+	"templates": [
+		{
+			"label": "New Cubemap Settings",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:cubemap_settings": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"$0": null
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,27 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/animation_controller",
+	"templates": [
+		{
+			"label": "New Animation Controllers",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"animation_controllers": {
+					"$0": null
+				}
+			}
+		},
+		{
+			"label": "New Animation Controller",
+			"path": "animation_controllers/*",
+			"pathType": "key",
+			"body": {
+				"controller.animation.${1:{{.namespace}}}.${2:{{.filename}}}.$3": {
+					"$0": null
+				}
+			}
+		}
+	]
+}

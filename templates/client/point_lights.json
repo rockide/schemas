@@ -1,0 +1,27 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/point_lights",
+	"templates": [
+		{
+			"label": "New Point Light Settings",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:point_light_settings": {
+					"colors": {
+						"$0": null
+					}
+				}
+			}
+		},
+		{
+			"label": "New Point Light",
+			"path": "minecraft:point_light_settings/colors/*",
+			"pathType": "key",
+			"body": {
+				"${1:{{.namespace}}}:$2": "#${3:FFFFFF}"
+			}
+		}
+	]
+}

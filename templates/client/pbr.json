@@ -1,0 +1,17 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/pbr",
+	"templates": [
+		{
+			"label": "New PBR Fallback Settings",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:pbr_fallback_settings": {
+					"$0": null
+				}
+			}
+		}
+	]
+}

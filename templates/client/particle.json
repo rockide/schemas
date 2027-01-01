@@ -1,0 +1,26 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/particle",
+	"templates": [
+		{
+			"label": "New Particle",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"particle_effect": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}",
+						"basic_render_parameters": {
+							"material": "${3}",
+							"texture": "${4}"
+						}
+					},
+					"components": {
+						"$0": null
+					}
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,30 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/music_definitions",
+	"templates": [
+		{
+			"label": "New Music Definitions",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"$1": {
+					"event_name": "${2}",
+					"min_delay": "${3}",
+					"max_delay": "${4}"
+				}
+			}
+		},
+		{
+			"label": "New Music Definition",
+			"path": "*",
+			"pathType": "key",
+			"body": {
+				"$1": {
+					"event_name": "${2}",
+					"min_delay": "${3}",
+					"max_delay": "${4}"
+				}
+			}
+		}
+	]
+}

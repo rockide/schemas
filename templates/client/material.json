@@ -1,0 +1,27 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/material",
+	"templates": [
+		{
+			"label": "New Materials",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"materials": {
+					"version": "1.0.0",
+					"$0": null
+				}
+			}
+		},
+		{
+			"label": "New Material",
+			"path": "materials/*",
+			"pathType": "key",
+			"body": {
+				"${1:{{.namespace}}}_$2:${3:entity_alphatest}": {
+					"$0": null
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,39 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/poi",
+	"templates": [
+		{
+			"kind": "server/poi/block",
+			"label": "New POI Block",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:poi_block": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"blocks": [
+						"${3}"
+					],
+					"$0": null
+				}
+			}
+		},
+		{
+			"kind": "server/poi/tag",
+			"label": "New POI Tag",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:poi_tag": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"$0": null
+				}
+			}
+		}
+	]
+}

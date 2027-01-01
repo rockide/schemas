@@ -1,0 +1,29 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/entity",
+	"templates": [
+		{
+			"label": "New Entity",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:entity": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}",
+						"is_spawnable": "${3:true}",
+						"is_summonable": "${4:true}"
+					},
+					"components": {
+						"minecraft:type_family": {
+							"family": ["${1:{{.namespace}}}", "${1:{{.namespace}}}:${2:{{.filename}}}"]
+						},
+						"$0": null
+					},
+					"component_groups": {},
+					"events": {}
+				}
+			}
+		}
+	]
+}

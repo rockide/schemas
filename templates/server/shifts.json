@@ -1,0 +1,24 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/shifts",
+	"templates": [
+		{
+			"label": "New Shifts",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:shifts": {
+					"collections": [
+						{
+							"collection": "${1:{{.namespace}}}:${2:{{.filename}}}",
+							"steps": [
+								"${0}"
+							]
+						}
+					]
+				}
+			}
+		}
+	]
+}

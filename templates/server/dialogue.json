@@ -1,0 +1,22 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/dialogue",
+	"templates": [
+		{
+			"label": "New Dialogue",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:npc_dialogue": {
+					"scenes": [
+						{
+							"scene_tag": "${1:{{.namespace}}}:${2:{{.filename}}}",
+							"$0": null
+						}
+					]
+				}
+			}
+		}
+	]
+}

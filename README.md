@@ -32,3 +32,9 @@ Create an env file for `bedrock-samples` and installed bedrock path. Example:
 BEDROCK_PATH=C:/bedrock-samples
 MINECRAFT_DATA_PATH=C:/XboxGames/Minecraft For Windows/Content/data
 ```
+
+## templates
+
+Run `bun run generate-template` to bundle `templates` into `dist/templates/templates.json`. See [DOCS.md](templates/DOCS.md) for the syntax.
+
+Used for [rockide](https://github.com/rockide/language-server) to generate json templates for Minecraft Bedrock Edition add-on development as json snippets.

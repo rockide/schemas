@@ -1,0 +1,26 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/voxel",
+	"templates": [
+		{
+			"label": "New Voxel Shape",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:voxel_shape": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"shape": {
+						"boxes": [
+							{
+								"$0": null
+							}
+						]
+					}
+				}
+			}
+		}
+	]
+}

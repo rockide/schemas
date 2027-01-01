@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/attachable",
+	"templates": [
+		{
+			"label": "New Attachable",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:attachable": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}",
+						"materials": {
+							"default": "${3}",
+							"enchanted": "entity_alphatest_glint"
+						},
+						"textures": {
+							"default": "textures/${4:{{.namespace_dir}}}/entity/${2:{{.filename}}}",
+							"enchanted": "textures/misc/enchanted_item_glint"
+						},
+						"geometry": {
+							"default": "geometry.${1:{{.namespace}}}.${2:{{.filename}}}"
+						},
+						"render_controllers": [
+							"${8}"
+						],
+						"$0": null
+					}
+				}
+			}
+		}
+	]
+}

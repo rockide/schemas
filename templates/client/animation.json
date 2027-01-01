@@ -1,0 +1,27 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/animation",
+	"templates": [
+		{
+			"label": "New Animations",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"animations": {
+					"$0": null
+				}
+			}
+		},
+		{
+			"label": "New Animation",
+			"path": "animations/*",
+			"pathType": "key",
+			"body": {
+				"animation.${1:{{.namespace}}}.${2:{{.filename}}}.$3": {
+					"$0": null
+				}
+			}
+		}
+	]
+}

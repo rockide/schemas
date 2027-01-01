@@ -1,0 +1,22 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/item",
+	"templates": [
+		{
+			"label": "New Client Item",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:item": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"components": {
+						"$0": null
+					}
+				}
+			}
+		}
+	]
+}

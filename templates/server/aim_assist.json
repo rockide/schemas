@@ -1,0 +1,18 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/aim_assist",
+	"templates": [
+		{
+			"label": "New Aim Assist Preset",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:aim_assist_preset": {
+					"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}",
+					"$0": null
+				}
+			}
+		}
+	]
+}

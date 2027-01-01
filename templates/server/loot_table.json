@@ -1,0 +1,55 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/loot_table",
+	"templates": [
+		{
+			"label": "New Loot Table",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"pools": [
+					{
+						"rolls": 1,
+						"entries": [
+							{
+								"type": "item",
+								"name": "${1}",
+								"weight": 1,
+								"$0": null
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"label": "New Empty",
+			"path": "pools/**/entries/*",
+			"pathType": "value",
+			"body": {
+				"type": "empty"
+			}
+		},
+		{
+			"label": "New Item",
+			"path": "pools/**/entries/*",
+			"pathType": "value",
+			"body": {
+				"type": "item",
+				"name": "${1}",
+				"$0": null
+			}
+		},
+		{
+			"label": "New Loot Table",
+			"path": "pools/**/entries/*",
+			"pathType": "value",
+			"body": {
+				"type": "loot_table",
+				"name": "${1}",
+				"$0": null
+			}
+		}
+	]
+}

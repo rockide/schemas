@@ -1,0 +1,20 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/lighting",
+	"templates": [
+		{
+			"label": "New Lighting Settings",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:lighting_settings": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}"
+					},
+					"$0": null
+				}
+			}
+		}
+	]
+}

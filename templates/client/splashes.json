@@ -1,0 +1,16 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/splashes",
+	"templates": [
+		{
+			"label": "New Splashes",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"splashes": [
+					"$1"
+				]
+			}
+		}
+	]
+}

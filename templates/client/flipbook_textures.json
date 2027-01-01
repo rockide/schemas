@@ -1,0 +1,30 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/flipbook_textures",
+	"templates": [
+		{
+			"label": "New Flipbook Textures",
+			"path": "",
+			"pathType": "value",
+			"body": [
+				{
+					"flipbook_texture": "textures/${1:{{.namespace_dir}}}/blocks/${2:filename}",
+					"atlas_tile": "${3:{{.namespace}}}:${2:filename}",
+					"ticks_per_frame": "${5}",
+					"$0": null
+				}
+			]
+		},
+		{
+			"label": "New Flipbook Texture",
+			"path": "*",
+			"pathType": "value",
+			"body": {
+				"flipbook_texture": "textures/${1:{{.namespace_dir}}}/blocks/${2:filename}",
+				"atlas_tile": "${3:{{.namespace}}}:${2:filename}",
+				"ticks_per_frame": "${5}",
+				"$0": null
+			}
+		}
+	]
+}

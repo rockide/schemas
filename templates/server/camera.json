@@ -1,0 +1,19 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/camera",
+	"templates": [
+		{
+			"label": "New Camera Preset",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:camera_preset": {
+					"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}",
+					"inherit_from": "$3",
+					"$0": null
+				}
+			}
+		}
+	]
+}

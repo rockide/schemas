@@ -1,0 +1,20 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/camera_list",
+	"templates": [
+		{
+			"label": "New Camera List",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:camera_list": {
+					"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}",
+					"cameras": [
+						"${3}"
+					]
+				}
+			}
+		}
+	]
+}

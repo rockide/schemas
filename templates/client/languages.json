@@ -1,0 +1,14 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/languages",
+	"templates": [
+		{
+			"label": "New Languages",
+			"path": "",
+			"pathType": "value",
+			"body": [
+				"${1:en_US}"
+			]
+		}
+	]
+}

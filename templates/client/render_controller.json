@@ -1,0 +1,66 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/render_controller",
+	"templates": [
+		{
+			"label": "New Render Controllers",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"render_controllers": {
+					"$0": null
+				}
+			}
+		},
+		{
+			"label": "New Render Controller",
+			"path": "render_controllers/*",
+			"pathType": "key",
+			"body": {
+				"controller.render.${1:{{.namespace}}}.${2:{{.filename}}}.$3": {
+					"geometry": "${4:Geometry.default}",
+					"materials": [
+						{
+							"*": "${5:Material.default}"
+						}
+					],
+					"textures": [
+						"${6:Texture.default}"
+					],
+					"$0": null
+				}
+			}
+		},
+		{
+			"label": "New Array of Textures",
+			"path": "render_controllers/*/arrays/textures",
+			"pathType": "key",
+			"body": {
+				"Array.${1:textures}": [
+					"$0"
+				]
+			}
+		},
+		{
+			"label": "New Array of Geometries",
+			"path": "render_controllers/*/arrays/geometries",
+			"pathType": "key",
+			"body": {
+				"Array.${1:geometries}": [
+					"$0"
+				]
+			}
+		},
+		{
+			"label": "New Array of Materials",
+			"path": "render_controllers/*/arrays/materials",
+			"pathType": "key",
+			"body": {
+				"Array.${1:materials}": [
+					"$0"
+				]
+			}
+		}
+	]
+}

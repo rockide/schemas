@@ -1,0 +1,51 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/crafting_item_catalog",
+	"templates": [
+		{
+			"label": "New Crafting Item Catalog",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:crafting_items_catalog": {
+					"categories": [
+						{
+							"category_name": "$1",
+							"groups": [
+								{
+									"group_identifier": {
+										"icon": "${2:{{.namespace}}}:$3",
+										"name": "${2:{{.namespace}}}:$5"
+									},
+									"items": [
+										"${0}"
+									]
+								}
+							]
+						}
+					]
+				}
+			}
+		},
+		{
+			"label": "New Category",
+			"path": "minecraft:crafting_items_catalog/categories/*",
+			"pathType": "value",
+			"body": {
+				"category_name": "$1",
+				"groups": [
+					{
+						"group_identifier": {
+							"icon": "${2:{{.namespace}}}:$3",
+							"name": "${2:{{.namespace}}}:$5"
+						},
+						"items": [
+							"${0}"
+						]
+					}
+				]
+			}
+		}
+	]
+}

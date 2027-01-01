@@ -1,0 +1,30 @@
+{
+	"$schema": "../schema.json",
+	"kind": "client/sound_definitions",
+	"templates": [
+		{
+			"label": "New Sound Definitions",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"sound_definitions": {
+					"$0": null
+				}
+			}
+		},
+		{
+			"label": "New Sound Definition",
+			"path": "sound_definitions/*",
+			"pathType": "key",
+			"body": {
+				"${1:{{.namespace}}}.$2": {
+					"category": "${3}",
+					"sounds": [
+						"sounds/${4:{{.namespace_dir}}}/$5"
+					]
+				}
+			}
+		}
+	]
+}

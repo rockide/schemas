@@ -1,0 +1,25 @@
+{
+	"$schema": "../schema.json",
+	"kind": "server/spawn_rule",
+	"templates": [
+		{
+			"label": "New Spawn Rule",
+			"path": "",
+			"pathType": "value",
+			"body": {
+				"format_version": "{{.format_version}}",
+				"minecraft:spawn_rules": {
+					"description": {
+						"identifier": "${1:{{.namespace}}}:${2:{{.filename}}}",
+						"population_control": "${3}"
+					},
+					"conditions": [
+						{
+							"$0": null
+						}
+					]
+				}
+			}
+		}
+	]
+}
